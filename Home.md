@@ -48,5 +48,15 @@ ICP Tasks
 ![Screen Shot 2020-04-26 at 6 34 15 PM](https://user-images.githubusercontent.com/22124420/80322788-ef987880-87ec-11ea-929d-66ce8de90794.png)
 
 * Report on new class ratio
+**After under sampling:** the class ratio is 25% for spam and 75% for ham i.e., 747 for spam and 1494 for ham
+![Screen Shot 2020-04-26 at 6 51 09 PM](https://user-images.githubusercontent.com/22124420/80323147-2cfe0580-87ef-11ea-9639-7c47c4d5d09a.png)
+
+**After over sampling:** the class ratio is 50% each for ham and spam i.e., 4825 for ham and 4825 for spam
+![Screen Shot 2020-04-26 at 6 51 26 PM](https://user-images.githubusercontent.com/22124420/80323148-2d969c00-87ef-11ea-9240-9b74feb660c0.png)
 
 * Compare the model performance on this modified data. 
+
+![Screen Shot 2020-04-19 at 6 28 10 PM](https://user-images.githubusercontent.com/22124420/80323137-240d3400-87ef-11ea-83f4-c4fd7794e2b0.png)
+![Screen Shot 2020-04-19 at 6 52 52 PM](https://user-images.githubusercontent.com/22124420/80323138-253e6100-87ef-11ea-952b-456c417ae254.png)
+![Screen Shot 2020-04-26 at 6 49 16 PM](https://user-images.githubusercontent.com/22124420/80323140-25d6f780-87ef-11ea-9e97-0a7a2f510dd5.png)
+![Screen Shot 2020-04-26 at 6 49 43 PM](https://user-images.githubusercontent.com/22124420/80323141-266f8e00-87ef-11ea-9381-60931d59ba09.png)
