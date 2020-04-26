@@ -18,6 +18,7 @@ b. Random Undersampling: Randomly delete examples in the majority class.
 ![Screen Shot 2020-04-26 at 6 33 42 PM](https://user-images.githubusercontent.com/22124420/80322787-eeffe200-87ec-11ea-9fcd-b177eff2a514.png)
 
 * After applying undersampling, i.e. duplicating the data in the minority class, the change looks like this:
+
 ![Screen Shot 2020-04-26 at 6 34 15 PM](https://user-images.githubusercontent.com/22124420/80322788-ef987880-87ec-11ea-929d-66ce8de90794.png)
 
 * Before oversampling:
@@ -36,9 +37,15 @@ ICP Tasks
 
 **Before Up/Down Sampling**
 
+![Screen Shot 2020-04-26 at 6 33 42 PM](https://user-images.githubusercontent.com/22124420/80322787-eeffe200-87ec-11ea-9fcd-b177eff2a514.png)
+
 **Up Sampling**
 
+![Screen Shot 2020-04-26 at 6 35 36 PM](https://user-images.githubusercontent.com/22124420/80322791-f0310f00-87ec-11ea-8287-16db69f23d9e.png)
+
 **Down Sampling**
+
+![Screen Shot 2020-04-26 at 6 34 15 PM](https://user-images.githubusercontent.com/22124420/80322788-ef987880-87ec-11ea-929d-66ce8de90794.png)
 
 * Report on new class ratio
 
