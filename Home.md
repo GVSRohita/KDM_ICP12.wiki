@@ -34,11 +34,11 @@ ICP Tasks
 ### STEPS FOLLOWED:
 * Solve the data imbalance issue with either random Undersampling or random oversampling.
 
-**Before Under Sampling**
+**Before Up/Down Sampling**
 
-**After Up Sampling**
+**Up Sampling**
 
-**After Up Sampling**
+**Down Sampling**
 
 * Report on new class ratio
 
