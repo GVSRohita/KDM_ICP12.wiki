@@ -49,16 +49,20 @@ ICP Tasks
 
 * Report on new class ratio
 **After under sampling:** the class ratio is 25% for spam and 75% for ham i.e., 747 for spam and 1494 for ham
+
 ![Screen Shot 2020-04-26 at 6 51 09 PM](https://user-images.githubusercontent.com/22124420/80323147-2cfe0580-87ef-11ea-9639-7c47c4d5d09a.png)
 
 **After over sampling:** the class ratio is 50% each for ham and spam i.e., 4825 for ham and 4825 for spam
+
 ![Screen Shot 2020-04-26 at 6 51 26 PM](https://user-images.githubusercontent.com/22124420/80323148-2d969c00-87ef-11ea-9240-9b74feb660c0.png)
 
 * Compare the model performance on this modified data. 
 The accuracy when Over-sampled is **99.7%** hence it is more than when it is Under-sampled which is **97.9%**
 
 **Accuracy when Over sampled:**
+
 ![Screen Shot 2020-04-26 at 7 02 45 PM](https://user-images.githubusercontent.com/22124420/80323394-be21ac00-87f0-11ea-8ed4-b7b5878e0f81.png)
 
 **Accuracy when Under sampled:**
+
 ![Screen Shot 2020-04-26 at 7 03 17 PM](https://user-images.githubusercontent.com/22124420/80323395-bf52d900-87f0-11ea-8a78-cdcb0bdcd3c4.png)
