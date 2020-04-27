@@ -56,3 +56,9 @@ ICP Tasks
 
 * Compare the model performance on this modified data. 
 The accuracy when Over-sampled is more than when it is Under-sampled
+
+**Accuracy when Over sampled:**
+![Screen Shot 2020-04-26 at 7 02 45 PM](https://user-images.githubusercontent.com/22124420/80323394-be21ac00-87f0-11ea-8ed4-b7b5878e0f81.png)
+
+**Accuracy when Under sampled:**
+![Screen Shot 2020-04-26 at 7 03 17 PM](https://user-images.githubusercontent.com/22124420/80323395-bf52d900-87f0-11ea-8a78-cdcb0bdcd3c4.png)
