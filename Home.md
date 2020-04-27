@@ -55,8 +55,4 @@ ICP Tasks
 ![Screen Shot 2020-04-26 at 6 51 26 PM](https://user-images.githubusercontent.com/22124420/80323148-2d969c00-87ef-11ea-9240-9b74feb660c0.png)
 
 * Compare the model performance on this modified data. 
-
-![Screen Shot 2020-04-19 at 6 28 10 PM](https://user-images.githubusercontent.com/22124420/80323137-240d3400-87ef-11ea-83f4-c4fd7794e2b0.png)
-![Screen Shot 2020-04-19 at 6 52 52 PM](https://user-images.githubusercontent.com/22124420/80323138-253e6100-87ef-11ea-952b-456c417ae254.png)
-![Screen Shot 2020-04-26 at 6 49 16 PM](https://user-images.githubusercontent.com/22124420/80323140-25d6f780-87ef-11ea-9e97-0a7a2f510dd5.png)
-![Screen Shot 2020-04-26 at 6 49 43 PM](https://user-images.githubusercontent.com/22124420/80323141-266f8e00-87ef-11ea-9381-60931d59ba09.png)
+The accuracy when Over-sampled is more than when it is Under-sampled
